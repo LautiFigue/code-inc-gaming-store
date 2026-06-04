@@ -378,6 +378,7 @@ footer {
 .botonera-redes {
     display: flex;
     justify-content: space-between;
+    flex-wrap: wrap;
 }
 
 .botonera-redes a {
