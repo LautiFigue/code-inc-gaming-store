@@ -1,0 +1,170 @@
+[
+    {
+        "id": 1,
+        "nombre": "Ryzen 7 5700g 4.6 Ghz",
+        "categoria": "procesador",
+        "descripcion": "",
+        "precio": 310000,
+        "imagen": "../img/ryzen75700g.png"
+    },
+    {
+        "id": 2,
+        "nombre": "Ryzen 5 5500x3d 4.0 Ghz",
+        "categoria":"procesador",
+        "descripcion": "",
+        "precio": 326000,
+        "imagen":"../img/ryzen55500x3d.png"
+    },
+    {
+        "id": 3,
+        "nombre": "Ryzen 7 5700x 4.6 Ghz",
+        "categoria":"procesador",
+        "descripcion": "",
+        "precio": 342600,
+        "imagen":"../img/ryzen75700x.png"
+    },
+    {
+        "id": 4,
+        "nombre": "Ryzen 5 5600gt 4.6 Ghz",
+        "categoria": "procesador",
+        "descripcion": "",
+        "precio": 250000,
+        "imagen": "../img/ryzen55600gt.png"
+    },
+    {
+        "id": 5,
+        "nombre": "Intel I7-12700 5.0 Ghz",
+        "categoria": "procesador",
+        "descripcion":"",
+        "precio": 585000,
+        "imagen": "../img/intelI7-12700.png"
+    },
+    {
+        "id": 6,
+        "nombre": "Intel I5-14400 4.7 Ghz",
+        "categoria": "procesador",
+        "descripcion":"",
+        "precio": 326000,
+        "imagen": "../img/inteli5-14400.png"
+    },
+
+
+    {
+        "id": 7,
+        "nombre": "Nvidia Gtx 1660 TI 6GB",
+        "categoria": "placa de video",
+        "descripcion": "",
+        "precio": 402000,
+        "imagen": "../img/nvidiagtx1660.png"
+    },
+    {
+        "id": 8,
+        "nombre": "Asus Nvidia Geforce RTX 3050 6GB GDDR6",
+        "categoria": "placa de video",
+        "descripcion":"",
+        "precio": 414000,
+        "imagen": "../img/rtx3050.jpg"
+    },
+    {
+        "id": 9,
+        "nombre": "Msi Nvidia Geforce RTX 5060 TI 16GB GDDR7",
+        "categoria": "placa de video",
+        "descripcion":"",
+        "precio": 1161200,
+        "imagen": "../img/rtx5060ti.jpg"
+    },
+    {
+        "id": 10,
+        "nombre": "AMD Radeon RX 6500 XT 4GB GDDR6",
+        "categoria": "placa de video",
+        "descripcion":"",
+        "precio": 326000,
+        "imagen": "../img/rx6500xt.jpg"
+    },
+    {
+        "id": 11,
+        "nombre": "Asus Prime Nvidia Geforce RTX 5050 8GB GDDR6",
+        "categoria": "placa de video",
+        "descripcion":"",
+        "precio": 615000,
+        "imagen": "../img/rtx5050.png"
+    },
+    {
+        "id": 12,
+        "nombre": "MSI Nvidia Geforce RTX 5060 Gaming 8GB GDDR7",
+        "categoria": "placa de video",
+        "descripcion": "",
+        "precio": 727600,
+        "imagen": "../img/rtx5060.png"
+    },
+
+
+    {
+        "id": 13,
+        "nombre": "Kingston 16gb 3200 Mhz DDR4",
+        "categoria": "memoria",
+        "descripcion": "",
+        "precio": 364000,
+        "imagen": "../img/kingston16gbpcie.png"
+    },
+    {
+        "id": 14,
+        "nombre": "Kingston Fury 8GB 3200 Mhz DDR4",
+        "categoria": "memoria",
+        "descripcion": "",
+        "precio": 165000,
+        "imagen":"../img/kingstonfury8gb.png"
+    },
+    {
+        "id": 15,
+        "nombre": "Kingstone Fury 16GB 3200 Mhz DDR4",
+        "categoria": "memoria",
+        "descripcion": "",
+        "precio": 374900,
+        "imagen":"../img/kingstonfury16GB.png"
+    },
+    {
+        "id": 16,
+        "nombre": "Kingston Fury 16GB 5600 Mhz DDR5",
+        "categoria": "memoria",
+        "descripcion": "",
+        "precio": 456000,
+        "imagen":"../img/kingstonfury16gb5600.png"
+    },
+
+
+    {
+        "id": 17,
+        "nombre": "SSD Kingston 500GB PCie",
+        "categoria": "almacenamiento",
+        "descripcion": "",
+        "precio": 182000,
+        "imagen":"../img/kingston500gbpcie.png"
+    },
+    {
+        "id": 18,
+        "nombre": "SSD Patriot 480GB Sata III",
+        "categoria": "almacenamiento",
+        "descripcion": "",
+        "precio": 131000,
+        "imagen":"../img/patriot480GBsata.png"
+    },
+    {
+        "id": 19,
+        "nombre": "SSD Kingston 960GB Sata III",
+        "categoria": "almacenamiento",
+        "descripcion": "",
+        "precio": 295000,
+        "imagen":"../img/kingston960gbsata.png"
+    },
+    {
+        "id": 20,
+        "nombre": "SSD Kingston 1TB PCie",
+        "categoria": "almacenamiento",
+        "descripcion": "",
+        "precio": 296500,
+        "imagen":"../img/kingston1tb.png"
+    }
+
+
+]
